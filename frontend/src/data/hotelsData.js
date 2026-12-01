@@ -1,0 +1,128 @@
+// src/data/hotelsData.js
+
+export const hotelsData = [
+  {
+    id: 1,
+    name: "The Grand Palace Hotel",
+    location: "Jaipur, Rajasthan",
+    city: "Jaipur",
+    price: 3500,
+    rating: 4.8,
+    reviewsCount: 124,
+    image: "/template-assets/img/hotel.jpg",
+    propertyType: "Luxury Resort",
+    roomType: "Deluxe Suite",
+    amenities: ["Free Wi-Fi", "Swimming Pool", "Spa", "Free Breakfast"],
+    featured: true,
+    description:
+      "Experience royal luxury with traditional Rajasthani architecture and world-class hospitality.",
+  },
+  {
+    id: 2,
+    name: "Ocean Breeze Resort",
+    location: "Goa, Beach Road",
+    city: "Goa",
+    price: 2800,
+    rating: 4.6,
+    reviewsCount: 98,
+    image: "/template-assets/img/hotel-2.jpg",
+    propertyType: "Beach Resort",
+    roomType: "Sea View Room",
+    amenities: ["Free Wi-Fi", "Swimming Pool", "Bar", "Beach Access"],
+    featured: true,
+    description:
+      "Steps away from the beach, offering panoramic ocean views and soothing sea breezes.",
+  },
+  {
+    id: 3,
+    name: "City Comfort Suites",
+    location: "Connaught Place, New Delhi",
+    city: "Delhi",
+    price: 1900,
+    rating: 4.3,
+    reviewsCount: 76,
+    image: "/template-assets/img/1.jpg",
+    propertyType: "Business Hotel",
+    roomType: "Executive Room",
+    amenities: ["Free Wi-Fi", "Gym", "Free Breakfast", "Airport Shuttle"],
+    featured: true,
+    description:
+      "Prime location in the heart of the capital city, ideal for business and leisure travelers.",
+  },
+  {
+    id: 4,
+    name: "Mountain Vista Inn",
+    location: "Mall Road, Manali",
+    city: "Manali",
+    price: 2200,
+    rating: 4.7,
+    reviewsCount: 110,
+    image: "/template-assets/img/2.jpg",
+    propertyType: "Boutique Hotel",
+    roomType: "Mountain View Cabin",
+    amenities: ["Free Wi-Fi", "Bonfire", "Restaurant", "Heating"],
+    featured: false,
+    description:
+      "Wake up to snow-capped mountain peaks and crisp alpine air in Manali.",
+  },
+  {
+    id: 5,
+    name: "Royal Heritage Haveli",
+    location: "Udaipur, Lake Pichola",
+    city: "Udaipur",
+    price: 4200,
+    rating: 4.9,
+    reviewsCount: 150,
+    image: "/template-assets/img/3.jpg",
+    propertyType: "Heritage Hotel",
+    roomType: "Lake View Suite",
+    amenities: ["Free Wi-Fi", "Swimming Pool", "Rooftop Dining", "Spa"],
+    featured: true,
+    description:
+      "An authentic royal heritage stay overlooking the serene waters of Lake Pichola.",
+  },
+  {
+    id: 6,
+    name: "Palm Residency Hotel",
+    location: "Bandra, Mumbai",
+    city: "Mumbai",
+    price: 3100,
+    rating: 4.4,
+    reviewsCount: 88,
+    image: "/template-assets/img/4.jpg",
+    propertyType: "Business Hotel",
+    roomType: "Premium King Room",
+    amenities: ["Free Wi-Fi", "Gym", "Restaurant", "Room Service"],
+    featured: false,
+    description:
+      "Modern luxury stay in Mumbai's vibrant cultural and commercial hub.",
+  },
+];
+
+// Popular destinations for Task 1
+export const destinations = [
+  {
+    name: "Jaipur",
+    state: "Rajasthan",
+    hotelsCount: 45,
+    image: "/template-assets/img/5.jpg",
+  },
+  {
+    name: "Goa",
+    state: "Goa",
+    hotelsCount: 62,
+    image: "/template-assets/img/6.jpg",
+  },
+  {
+    name: "Manali",
+    state: "Himachal",
+    hotelsCount: 38,
+    image: "/template-assets/img/7.jpg",
+  },
+  {
+    name: "Udaipur",
+    state: "Rajasthan",
+    hotelsCount: 29,
+    image: "/template-assets/img/8.jpg",
+  },
+];
