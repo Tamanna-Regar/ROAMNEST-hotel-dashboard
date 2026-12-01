@@ -150,13 +150,20 @@ App: `http://localhost:5173`
 
 ## 📸 Screenshots
 
-| Home | Hotel Listing |
-|------|---------------|
-| _add screenshot_ | _add screenshot_ |
+### Home
+![Home](screenshots/home.png)
 
-| Checkout | AI Insights |
-|----------|-------------|
-| _add screenshot_ | _add screenshot_ |
+### Hotel Listing with Filters
+![Hotel Listing](screenshots/hotel-listing.png)
+
+### My Reservations
+![My Reservations](screenshots/reservations.png)
+
+### AI Guest Behavior Analysis
+![AI Insights](screenshots/ai-insights.png)
+
+### Swagger API Documentation
+![Swagger API](screenshots/swagger-api.png)
 
 ## 🔮 Future Improvements
 
